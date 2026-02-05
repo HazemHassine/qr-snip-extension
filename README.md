@@ -32,7 +32,6 @@ A lightweight Chrome extension that scans the visible page for a QR code and cop
 - `offscreen.html`: offscreen document used for decoding.
 - `offscreen.js`: QR decode + clipboard copy.
 - `jsQR.js`: QR decoding library.
-- `copy-helper.html`: legacy clipboard helper (not used by default).
 
 ## Development
 - No build step is required.
