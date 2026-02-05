@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "QR Snip & Copy",
+  "version": "1.3",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "offscreen",
+    "notifications",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "scan-qr": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+X",
+        "mac": "Command+Shift+X"
+      },
+      "description": "Scan page for QR Code"
+    }
+  }
+}

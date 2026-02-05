@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+    <script>
+        // Get the text from the URL parameters
+        const params = new URLSearchParams(window.location.search);
+        const text = params.get('text');
+
+        if (text) {
+            navigator.clipboard.writeText(text).then(() => {
+                window.close(); // Close immediately after copying
+            }).catch(err => {
+                console.error('Copy failed', err);
+                window.close();
+            });
+        } else {
+            window.close();
+        }
+    </script>
+</body>
+</html>
